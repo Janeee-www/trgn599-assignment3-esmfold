@@ -1,0 +1,12 @@
+torch==2.7.1
+numpy==1.26.4
+fair-esm==2.0.0
+biopython==1.88
+tmtools==0.3.0
+omegaconf==2.4.0
+einops==0.8.2
+ml-collections==1.1.0
+dm-tree==0.1.10
+scipy==1.17.1
+ipykernel==7.4.0
+nbconvert==7.17.2
